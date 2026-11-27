@@ -1,1 +1,1 @@
-# estudo-inform-tica
+# estudo-informática
