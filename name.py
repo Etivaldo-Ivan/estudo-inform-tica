@@ -2,5 +2,6 @@ print("Etivaldo Ivan Mucavele")
 print("Quero dominar a programação")
 curso= input("Que área queres dominar? ")
 print("Boa escolha:", curso)
-
-
+valor=input("Quantos anos você tem:? ")
+idade = int(valor)
+print ("Daqui a 10 anos terás: ", idade + 10, "anos")
