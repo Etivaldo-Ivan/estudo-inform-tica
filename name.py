@@ -1,5 +1,6 @@
 print("Etivaldo Ivan Mucavele")
 print("Quero dominar a programação")
-print("A tua mensagem")
+curso= input("Que área queres dominar? ")
+print("Boa escolha:", curso)
 
 
